@@ -6,7 +6,7 @@
 #   git clone --branch feat/u1.5 https://github.com/OpenSenseNova/SenseNova-U1.git && git -C SenseNova-U1 checkout 48bf827
 torch==2.14.0
 torchvision==0.29.0
-transformers==5.17.0
+transformers==5.25.0
 safetensors
 pillow==13.0.0
 numpy
