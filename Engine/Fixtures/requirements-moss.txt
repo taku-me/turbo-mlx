@@ -5,8 +5,8 @@
 # give its path to make_moss_image_fixture.py / moss_image_reference.py; the Python that runs them
 # needs these packages (mlx only to draw the engine's noise in moss_image_reference.py).
 torch==2.14.0
-transformers==5.17.0
-diffusers==0.38.0
+transformers==5.25.0
+diffusers==0.43.0
 safetensors
 pillow==13.0.0
 numpy
